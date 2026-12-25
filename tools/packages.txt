@@ -1,0 +1,15 @@
+# action  package  what it is
+uninstall com.google.android.youtube.tvunplugged           YouTube TV (the paid live TV service)
+uninstall com.hulu.livingroomplus                          Hulu
+uninstall com.haystack.android                             Haystack News
+uninstall com.instagram.airwave                            Instagram for TV
+uninstall com.disney.disneyplus                            Disney+
+disable   com.google.android.youtube.tv                    YouTube (SmartTube is used instead)
+disable   com.google.android.youtube.tvmusic               YouTube Music
+disable   com.google.android.play.games                    Play Games
+disable   com.android.printspooler                         Printing
+disable   com.google.android.syncadapters.calendar         Calendar sync
+disable   com.google.android.feedback                      Google feedback reports
+disable   com.android.tv.feedbackconsent                   Feedback consent
+disable   com.android.federatedcompute.services            On-device learning for Google
+disable   com.android.ondevicepersonalization.services     On-device ad and content personalisation

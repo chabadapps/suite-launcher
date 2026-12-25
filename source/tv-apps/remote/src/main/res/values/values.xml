@@ -1,0 +1,4 @@
+<resources>
+    <string name="service_desc">Lets Remote Buttons see remote button presses so it can run the action you chose. It cannot read what is on the screen.</string>
+    <style name="App" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">@drawable/bg</item><item name="android:colorAccent">#FFFFFF</item></style>
+</resources>

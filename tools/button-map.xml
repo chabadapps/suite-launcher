@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+    <string name="k190/short">{&quot;key&quot;: &quot;k190&quot;, &quot;press&quot;: &quot;short&quot;, &quot;action&quot;: &quot;app&quot;, &quot;arg&quot;: &quot;org.smarttube.stable&quot;, &quot;label&quot;: &quot;Open SmartTube&quot;}</string>
+    <string name="k172/short">{&quot;key&quot;: &quot;k172&quot;, &quot;press&quot;: &quot;short&quot;, &quot;action&quot;: &quot;quick&quot;, &quot;arg&quot;: &quot;&quot;, &quot;label&quot;: &quot;Quick menu&quot;}</string>
+    <string name="k3/long">{&quot;key&quot;: &quot;k3&quot;, &quot;press&quot;: &quot;long&quot;, &quot;action&quot;: &quot;quick&quot;, &quot;arg&quot;: &quot;&quot;, &quot;label&quot;: &quot;Quick menu&quot;}</string>
+    <string name="k172/long">{&quot;key&quot;: &quot;k172&quot;, &quot;press&quot;: &quot;long&quot;, &quot;action&quot;: &quot;mouse&quot;, &quot;arg&quot;: &quot;&quot;, &quot;label&quot;: &quot;Mouse on or off&quot;}</string>
+    <string name="k288/short">{&quot;key&quot;: &quot;k288&quot;, &quot;press&quot;: &quot;short&quot;, &quot;action&quot;: &quot;stay&quot;, &quot;arg&quot;: &quot;&quot;, &quot;label&quot;: &quot;Your stay card&quot;}</string>
+</map>
