@@ -2,7 +2,7 @@
 
 Turns a TV box into a hotel-style TV for your guest suite: the guests' name on the home screen, a welcome page with a Wi-Fi code, Shabbos times and a remote that is easy to use.
 
-**[Download](https://github.com/chabadapps/suite-launcher/releases/latest)** · **[See more pictures](https://www.chabadbuffalo.com/apps/suite-launcher/)** · **[Setup guide](SETUP.md)**
+**[Download](https://github.com/chabadapps/suite-launcher/releases/latest)** · **[See more pictures](https://www.chabadapps.com/suite-launcher/)** · **[Setup guide](SETUP.md)**
 
 ![Home screen](docs/home.jpg)
 
@@ -64,5 +64,3 @@ Email [apps@chabadbuffalo.com](mailto:apps@chabadbuffalo.com). Please don't send
 GPL v2 or later. See [LICENSE](LICENSE). You may use it, change it and pass it on; versions you pass on must stay open too.
 
 Uses AndroidX, Coil, OkHttp, Media3 and ZXing (Apache 2.0) and the Outfit font (OFL). Apple's aerial videos are streamed from Apple and are not included. Not connected with onn, Google, YouTube or Apple.
-
-Made by [ChabadBuffalo.com](https://www.chabadbuffalo.com/).
