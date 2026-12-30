@@ -6,7 +6,7 @@ This guide is written for a person, or for **Claude** running on a computer in t
 
 You need: a TV box with Android 13 or newer, a computer on the same Wi-Fi (Mac or Linux; on Windows use Git Bash), and Android platform-tools (`adb`): https://developer.android.com/tools/releases/platform-tools
 
-Download `suite-launcher.zip` from the [latest release](https://github.com/chabadbuffalo/suite-launcher/releases/latest) and unzip it. The apps are in its `apks` folder; a plain copy of the GitHub code doesn't have them.
+Download `suite-launcher.zip` from the [latest release](https://github.com/chabadapps/suite-launcher/releases/latest) and unzip it. The apps are in its `apks` folder; a plain copy of the GitHub code doesn't have them.
 
 ## 1. Finish the TV's first setup
 

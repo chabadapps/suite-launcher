@@ -2,7 +2,7 @@
 
 Turns a TV box into a hotel-style TV for your guest suite: the guests' name on the home screen, a welcome page with a Wi-Fi code, Shabbos times and a remote that is easy to use.
 
-**[Download](https://github.com/chabadbuffalo/suite-launcher/releases/latest)** · **[See more pictures](https://www.chabadbuffalo.com/apps/suite-launcher/)** · **[Setup guide](SETUP.md)**
+**[Download](https://github.com/chabadapps/suite-launcher/releases/latest)** · **[See more pictures](https://www.chabadbuffalo.com/apps/suite-launcher/)** · **[Setup guide](SETUP.md)**
 
 ![Home screen](docs/home.jpg)
 
@@ -34,7 +34,7 @@ The full list is in [docs/FEATURES.md](docs/FEATURES.md). What is removed from t
 
 ## Install
 
-1. Download `suite-launcher.zip` from the [latest release](https://github.com/chabadbuffalo/suite-launcher/releases/latest).
+1. Download `suite-launcher.zip` from the [latest release](https://github.com/chabadapps/suite-launcher/releases/latest).
 2. Connect a computer to the box. [SETUP.md](SETUP.md) shows how.
 3. Run `tools/setup.sh`, then `tools/debloat.sh`.
 4. On the TV, open **Customize** and fill in your own details.

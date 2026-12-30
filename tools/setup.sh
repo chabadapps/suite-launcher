@@ -3,7 +3,7 @@
 #   bash setup.sh               everything except the ad-blocking DNS
 #   bash setup.sh --adblock     also sends the box's DNS lookups to AdGuard's public DNS, which blocks most ads
 cd "$(dirname "$0")"; . ./tv.sh
-[ -f ../apks/launcher.apk ] || { echo "The apps are missing. Download suite-launcher.zip from https://github.com/chabadbuffalo/suite-launcher/releases/latest"; exit 1; }
+[ -f ../apks/launcher.apk ] || { echo "The apps are missing. Download suite-launcher.zip from https://github.com/chabadapps/suite-launcher/releases/latest"; exit 1; }
 # Remote Buttons first: it defines the permission that the launcher asks for, and Android only grants it in this order.
 for a in ../apks/remote.apk ../apks/launcher.apk $(ls ../apks/*.apk | grep -vE '/(remote|launcher)\.apk$' || true); do echo "Installing $(basename "$a")"; adb -s "$TV" install -r "$a" </dev/null | tail -1; done
 sh_ pm grant $R android.permission.WRITE_SECURE_SETTINGS
