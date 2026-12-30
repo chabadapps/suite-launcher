@@ -84,3 +84,37 @@ cd source/tv-apps && sh gradlew :launcher:assembleDebug :remote:assembleDebug
 - Install Remote Buttons before the launcher, for the same reason.
 - An app signed with another key cannot update an installed one. Uninstall first (this erases its settings), or keep using one key. The APKs here are signed with the original builder's debug key, which is not included.
 - `setup.sh` and `pin.sh` need the **debug** builds: they write the settings with `run-as`.
+
+## Tips for Claude (or another AI)
+
+Learned while setting up our own box. Read the steps above first.
+
+**How to work**
+
+- **Ask first:** which box and remote they have, which apps guests should see, and whether guests sign in to their own Netflix. Then edit `tools/packages.txt` to match, because it removes Disney+ and Hulu and turns off the regular YouTube.
+- **Run it on a computer in the same building as the TV.** The box is reached over the home Wi-Fi, so an AI on a web server can't do it.
+- **Go one step at a time and ask what is on the screen.** You can't see the TV, and the person can.
+- **On another model, don't assume the package names are the same.** The script skips what is not there, but other ads or a different maker's home screen may stay. List the box's apps and show the person before adding any to the list.
+- **Keep a note of what you changed**, with a copy of your `packages.txt`, so the same setup can be put on the next box.
+
+**Things that get in the way**
+
+- **The pairing port and the connect port are different, and they change.** If connecting fails, read the numbers from the TV again before trying anything else.
+- **If more than one device is connected, name the box:** `TV=<ip:port> bash setup.sh`. The scripts stop rather than guess.
+- **If the buttons do nothing, open Accessibility on the TV and check that Remote Buttons is on.** The mouse, sleep timer, restart and turn-off need it too.
+- **With another remote, set the buttons again** with "Change a button". Their numbers belong to the onn remote.
+- **If the box says there is no internet after `--adblock`, set Private DNS back to Automatic.** Some networks block that service.
+- **Don't turn off Google Play services to save memory.** Many apps and casting stop working.
+
+**Guests and Shabbos**
+
+- **For the city, use "City, State" or a US ZIP code, and look at the place it found.** Many towns share a name, and the wrong one gives wrong candle lighting times. Compare them with a calendar you trust, and set the number of minutes to your custom.
+- **When a guest leaves, look through the erase list yourself.** SmartTube, the web browser and VLC are not ticked at first, because they hold your own setup. If a guest signed in there, tick them too.
+- **Use a separate guest Wi-Fi if the router has one.** The name and password are shown on the TV for anyone in the room.
+- **It is not a filter.** It chooses what is on the home screen, but not what plays inside an app. If the family wants a filter, set that up on the router or in each app.
+
+**Finish**
+
+- **Test with a made-up family:** welcome page, scan the Wi-Fi code with a phone, every remote button, then turn the box off and on.
+- **Set the PIN last, and let the person choose it.** Then turn wireless debugging off.
+- **If you build your own copy, keep the signing key.** Without it you can't update the box and would have to uninstall and set up again.

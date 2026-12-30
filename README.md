@@ -41,6 +41,8 @@ The full list is in [docs/FEATURES.md](docs/FEATURES.md). What is removed from t
 
 Or tell Claude on your computer: "Set up Suite Launcher on my TV box using SETUP.md."
 
+**Using Claude or another AI?** Give it the folder and ask it to read [SETUP.md](SETUP.md) first. At the end are tips for the AI, from what we learned while making this app.
+
 ## What is here
 
 | Folder | What is in it |
